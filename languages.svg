@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="190" viewBox="0 0 560 190" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<text x="0" y="20" font-size="16" font-weight="600" fill="#0d766e">Languages in own repositories</text>
+<g font-size="13" fill="#8b949e">
+<text x="0" y="52">TypeScript</text><rect x="110" y="42" width="354" height="10" rx="5" fill="#0d766e"/><text x="475" y="52">70.8%</text>
+<text x="0" y="76">JavaScript</text><rect x="110" y="66" width="57" height="10" rx="5" fill="#0d766e" opacity="0.85"/><text x="475" y="76">11.3%</text>
+<text x="0" y="100">Rust</text><rect x="110" y="90" width="32" height="10" rx="5" fill="#0d766e" opacity="0.7"/><text x="475" y="100">6.4%</text>
+<text x="0" y="124">HTML</text><rect x="110" y="114" width="22" height="10" rx="5" fill="#0d766e" opacity="0.55"/><text x="475" y="124">4.4%</text>
+<text x="0" y="148">CSS</text><rect x="110" y="138" width="16" height="10" rx="5" fill="#0d766e" opacity="0.45"/><text x="475" y="148">3.2%</text>
+<text x="0" y="172">Svelte</text><rect x="110" y="162" width="13" height="10" rx="5" fill="#0d766e" opacity="0.35"/><text x="475" y="172">2.6%</text>
+</g>
+</svg>
