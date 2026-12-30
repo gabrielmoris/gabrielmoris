@@ -23,7 +23,7 @@ Also Next.js, Vue, Nuxt, Node.js, PostgreSQL and MongoDB. Current focus: AI, str
 - **[Demosratio](https://github.com/gabrielmoris/Demosratio)** — Open source. It measures how representative parliaments and councils really are.
 - **[RefHub](https://refhub.gabrielcmoris.com)** — Find and share referral codes. Web and Android, in English, German and Spanish.
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielmoris&layout=compact&hide_border=true&title_color=0d766e&text_color=1f2328&custom_title=Languages%20in%20own%20repositories" alt="Languages in own repositories" />
+<img src="languages.svg" alt="Languages in own repositories" />
 
 Spanish and Galician native, English and German at work, learning Mandarin.
 
