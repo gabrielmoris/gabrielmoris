@@ -1,6 +1,6 @@
-<a href="https://www.gabrielcmoris.com/"><img align="right" src="https://onionimageboard.s3.amazonaws.com/portfolio/bust.svg" height="160" alt="Gabriel, Open Peeps illustration" /></a>
-
 # Gabriel Chamorro Moris
+
+<a href="https://www.gabrielcmoris.com/"><img align="right" src="https://onionimageboard.s3.amazonaws.com/portfolio/bust.svg" height="160" alt="Gabriel, Open Peeps illustration" /></a>
 
 Software engineer at Smartseer in Frankfurt, where I build dashboards and charts for data and performance, mostly React and TypeScript. Design included.
 
